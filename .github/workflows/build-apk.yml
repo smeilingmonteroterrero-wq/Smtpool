@@ -1,7 +1,6 @@
-
 name: Build SMTPOOL APK
 
-'on':
+on:
   workflow_dispatch:
 
 jobs:
