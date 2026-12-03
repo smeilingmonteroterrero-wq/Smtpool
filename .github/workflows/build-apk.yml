@@ -42,4 +42,3 @@ jobs:
         with:
           name: SMTPOOL-APK
           path: SMTPOOL-Android/app/build/outputs/apk/debug/app-debug.apk
-          
